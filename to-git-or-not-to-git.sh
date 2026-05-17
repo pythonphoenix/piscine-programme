@@ -1,0 +1,1 @@
+grep '^170 ' superhero | cut -d' ' -f2-4 | tr ' ' '\n'
